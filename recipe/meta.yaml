@@ -1,4 +1,4 @@
-{% set version = "1.6.1" %}
+{% set version = "1.6.2" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/Polychrome_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/Polychrome/Polychrome_{{ version }}.tar.gz
-  sha256: 4213cfb6247b58153d3668ea09a2691e99939cb2618ba322c80f95894acac58c
+  sha256: 4a44096c2e36682a33a06a7c18f170fb069994e68864ea78648702d672733e43
 
 build:
   number: 0
